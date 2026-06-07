@@ -1,0 +1,34 @@
+.head{
+    display: flex;
+    height: 50vh;
+    gap:30px;
+}
+fieldset{
+    width: 30vh;
+    height: 50vh;
+}
+.post1{
+    background-image: url(girl1.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.post2{
+    background-image: url(boy.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+.post3{
+    background-image: url(group.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+button{
+   background-color: "none";
+}
+.button{
+    display: flex;
+    flex-direction: column;
+    width: 10px;
+    margin-left:25vh;
+    margin-top: 25vh;
+}
