@@ -9,9 +9,10 @@ const[likes3,SetLikes3]=useState(0);
 const [dislikes3,SetDislikes3]=useState(0);
 return (
 <>
+
 <div className="head">
     <div>
-        <h1>Post1</h1>
+        <h1 style={{color:"0f172a",marginLeft:"8vh"}}>Post1</h1>
 <fieldset className="post1">
 <div className="button">
 <button onClick={()=>{
@@ -25,10 +26,9 @@ return (
 </fieldset>
 </div>
 <div>
-<h1>Post2</h1>
+<h1 style={{color: "#ffffff",
+textShadow: "2px 2px 4px rgba(0,0,0,0.3)",marginLeft:"8vh"}}>Post2</h1>
 <fieldset className="post2">
-   
-
 <div className="button">
 <button onClick={()=>{
     SetLikes2(likes2+1);
@@ -42,7 +42,7 @@ return (
 </fieldset>
 </div>
 <div>
-<h1>Post3</h1>
+<h1 style={{color:"0f172a",marginLeft:"8vh"}}>Post3</h1>
 <fieldset className="post3">
 <div className="button">
 <button onClick={()=>{

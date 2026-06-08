@@ -1,7 +1,12 @@
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe)
+}
 .head{
     display: flex;
     height: 50vh;
     gap:30px;
+   margin-left: 50vh;
+
 }
 fieldset{
     width: 30vh;
@@ -11,16 +16,37 @@ fieldset{
     background-image: url(girl1.jpg);
     background-repeat: no-repeat;
     background-size:cover;
+    transition:0.3s ease;
+}
+.post1:hover{
+    transform: translateY(-10px);
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: 5px 10px 10px rgba(0,0,0,0.3);
 }
 .post2{
     background-image: url(boy.jpg);
     background-repeat: no-repeat;
     background-size:cover;
+    transition:0.3s ease;
+}
+.post2:hover{
+    transform: translateY(-10px);
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: 5px 10px 10px rgba(0,0,0,0.3);
 }
 .post3{
     background-image: url(group.jpg);
     background-repeat: no-repeat;
     background-size:cover;
+    transition:0.3s ease;
+}
+.post3:hover{
+    transform: translateY(-10px);
+    border-radius: 10px;
+    border: 2px solid black;
+    box-shadow: 5px 10px 10px rgba(0,0,0,0.3);
 }
 button{
    background-color: "none";
@@ -31,4 +57,5 @@ button{
     width: 10px;
     margin-left:25vh;
     margin-top: 25vh;
+    
 }
